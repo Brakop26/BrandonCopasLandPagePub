@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#191d21" rx="10"/>
+  <text x="5" y="45" fill="white" font-size="35" font-weight="900" letter-spacing="-3" font-family="Arial,sans-serif">BC</text>
+  <path fill="#f58220" d="M52 38h7v7h-7z"/>
+</svg>
